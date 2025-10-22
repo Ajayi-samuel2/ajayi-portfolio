@@ -1,0 +1,178 @@
+/* =========================
+   Ajayi Abiola Samuel Portfolio Style
+   Professional Blue & White Theme
+   ========================= */
+
+/* General */
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: white;
+}
+
+p {
+  color: black;
+  line-height: 1.8;
+}
+.lead {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  transition: all 0.3s ease;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #002b5b !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #004b8d !important;
+}
+
+.btn-primary {
+  background-color: #004b8d;
+  border-color: #004b8d;
+}
+
+.btn-primary:hover {
+  background-color: #003b74;
+  border-color: #003b74;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(to right, #002b5b, #004b8d);
+  color: white;
+  padding-top: 120px;
+  padding-bottom: 100px;
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+}
+
+.hero-section h4 {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Section Titles */
+.section-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  color: #002b5b;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #004b8d;
+  margin: 10px auto 0;
+  border-radius: 3px;
+}
+
+/* About Section */
+#about p {
+  text-align: justify;
+}
+
+/* Core Interests */
+#interests {
+  background-color: #f8f9fa;
+}
+
+.core-icon {
+  color: #004b8d;
+  font-size: 2.5rem;
+  transition: transform 0.3s ease;
+}
+
+.core-icon:hover {
+  transform: scale(1.15);
+}
+
+#interests h6 {
+  margin-top: 10px;
+  color: #002b5b;
+  font-weight: 600;
+}
+
+/* Highlights */
+.highlight-card {
+  border: none;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.highlight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.highlight-card i {
+  color: #004b8d;
+}
+
+/* Footer */
+footer {
+  background: #002b5b;
+  color: #fff;
+  padding: 40px 0;
+}
+
+footer a {
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #66a3ff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #004b8d;
+  border-radius: 5px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .hero-section {
+    text-align: center;
+  }
+  .hero-img img {
+    margin-bottom: 20px;
+  }
+}
